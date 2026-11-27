@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: royalblue;
+    width: 600px;
+    padding: 40px;
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+.container h1 {
+    color: #ffffff; 
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+}
